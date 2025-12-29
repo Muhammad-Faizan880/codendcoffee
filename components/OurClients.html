@@ -1,0 +1,146 @@
+<section class="lg:pt-[120px] pt-[60px] sm:pb-[100px] pb-[50px] bg-white overflow-hidden">
+  <style>
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .animate-fadeInUp {
+      animation: fadeInUp 0.7s ease-out forwards;
+    }
+    
+    .animation-delay-200 {
+      animation-delay: 0.2s;
+    }
+    
+    .animation-delay-400 {
+      animation-delay: 0.4s;
+    }
+    
+    /* Hover shadow at bottom only */
+    .card-container {
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    
+    .card-container:hover {
+      transform: translateY(-3px);
+    }
+    
+    .card-container:hover::before {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 10%;
+      width: 80%;
+      height: 15px;
+      background: radial-gradient(ellipse at center, rgba(131, 131, 255, 0.3) 0%, rgba(255, 255, 255, 0) 70%);
+      border-radius: 50%;
+      z-index: -1;
+      filter: blur(4px);
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+    
+    .card-container::before {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 10%;
+      width: 80%;
+      height: 15px;
+      background: radial-gradient(ellipse at center, rgba(131, 131, 255, 0.3) 0%, rgba(255, 255, 255, 0) 70%);
+      border-radius: 50%;
+      z-index: -1;
+      filter: blur(4px);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+  </style>
+  
+  <div class="container max-w-[808px] px-4 mx-auto">
+    <!-- Heading -->
+    <h2 class="lg:text-[48px] text-[26px] font-bold text-[#212121] text-center lg:leading-[65px] leading-[42px] font-['poppins'] transform transition-all duration-700 opacity-0 translate-y-8 animate-fadeInUp">
+      Our Partners & Clients
+    </h2>
+
+    <p class="text-[14px] font-normal text-[#5f5f5f] text-center leading-[27px] font-['poppins'] pt-[17px] italic transform transition-all duration-700 opacity-0 translate-y-8 animate-fadeInUp animation-delay-200">
+      Trusted by Businesses Worldwide
+    </p>
+
+    <p class="text-[14px] font-normal text-[#919191] text-center leading-[27px] font-['poppins'] sm:max-w-[600px] w-full mx-auto pt-2 transform transition-all duration-700 opacity-0 translate-y-8 animate-fadeInUp animation-delay-400">
+      From emerging startups to established global brands, we build long-term
+      partnerships that make businesses stronger, smarter, and more scalable.
+    </p>
+
+    <div class="w-full mt-6 sm:mt-8 lg:mt-10">
+      <div class="max-w-[1280px] mx-auto">
+        <!-- Grid -->
+        <div class="grid grid-cols-3 gap-6 justify-items-center">
+
+          <!-- Card Template - Bottom shadow on hover -->
+          <div class="card-container group w-[100px] sm:w-full rounded-lg overflow-hidden">
+            <div class="bg-[linear-gradient(180deg,#8383FF_0%,#FFFFFF_100%)] p-[1px] rounded-lg w-full h-[60px] sm:min-h-[140px] flex items-center justify-center transition-all duration-300">
+              <div class="bg-white w-full h-full flex items-center justify-center rounded-lg">
+                <img src="./assets/client1.png" alt="Client Logo" class="w-full max-w-[80px] sm:max-w-[160px] xl:max-w-[190px] h-auto mx-auto" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card-container group w-[100px] sm:w-full rounded-lg overflow-hidden">
+            <div class="bg-[linear-gradient(180deg,#8383FF_0%,#FFFFFF_100%)] p-[1px] rounded-lg w-full h-[60px] sm:min-h-[140px] flex items-center justify-center transition-all duration-300">
+              <div class="bg-white w-full h-full flex items-center justify-center rounded-lg">
+                <img src="./assets/client2.png" alt="Client Logo" class="w-full max-w-[80px] sm:max-w-[160px] xl:max-w-[190px] h-auto mx-auto" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card-container group w-[100px] sm:w-full rounded-lg overflow-hidden">
+            <div class="bg-[linear-gradient(180deg,#8383FF_0%,#FFFFFF_100%)] p-[1px] rounded-lg w-full h-[60px] sm:min-h-[140px] flex items-center justify-center transition-all duration-300">
+              <div class="bg-white w-full h-full flex items-center justify-center rounded-lg">
+                <img src="./assets/client3.png" alt="Client Logo" class="w-full max-w-[80px] sm:max-w-[160px] xl:max-w-[190px] h-auto mx-auto" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card-container group w-[100px] sm:w-full rounded-lg overflow-hidden">
+            <div class="bg-[linear-gradient(180deg,#8383FF_0%,#FFFFFF_100%)] p-[1px] rounded-lg w-full h-[60px] sm:min-h-[140px] flex items-center justify-center transition-all duration-300">
+              <div class="bg-white w-full h-full flex items-center justify-center rounded-lg">
+                <img src="./assets/client4.png" alt="Client Logo" class="w-full max-w-[80px] sm:max-w-[160px] xl:max-w-[190px] h-auto mx-auto" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card-container group w-[100px] sm:w-full rounded-lg overflow-hidden">
+            <div class="bg-[linear-gradient(180deg,#8383FF_0%,#FFFFFF_100%)] p-[1px] rounded-lg w-full h-[60px] sm:min-h-[140px] flex items-center justify-center transition-all duration-300">
+              <div class="bg-white w-full h-full flex items-center justify-center rounded-lg">
+                <img src="./assets/client5.png" alt="Client Logo" class="w-full max-w-[80px] sm:max-w-[160px] xl:max-w-[190px] h-auto mx-auto" />
+              </div>
+            </div>
+          </div>
+
+          <!-- "+ Many more" -->
+          <div class="card-container group w-[100px] sm:w-full rounded-lg overflow-hidden">
+            <div class="bg-[linear-gradient(180deg,#8383FF_0%,#FFFFFF_100%)] p-[1px] rounded-lg w-full h-[60px] sm:min-h-[140px] flex items-center justify-center transition-all duration-300">
+              <div class="bg-white w-full h-full flex items-center justify-center rounded-lg">
+                <div class="flex items-center gap-2">
+                  <span class="text-[10px] sm:text-sm md:text-[15px] xl:text-[15px] font-semibold text-dark group-hover:text-blue-600 transition-colors duration-300">
+                    + Many more
+                  </span>
+                  <img src="./assets/arrow.png" alt="Arrow" class="h-2 w-4 sm:h-4 sm:w-8 xl:h-[20px] xl:w-[38px] transition-transform duration-300 group-hover:translate-x-2" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

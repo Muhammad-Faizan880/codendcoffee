@@ -1,0 +1,150 @@
+<!-- components/Hero.html -->
+<section
+  id="hero"
+  class="relative overflow-hidden pt-10 sm:pt-9 lg:pt-[100px]"
+>
+  <!-- Background decorative image -->
+  <img
+    src="./assets/double.png"
+    alt=""
+    class="absolute -right-16 sm:-right-[200px] sm:bottom-[50px] bottom-[100px] w-[200px] h-[205px] sm:w-[400px] sm:h-[265px] md:w-[700px] md:h-[351px] opacity-70 md:opacity-100"
+  />
+
+  <div
+    class="container grid grid-cols-12  items-center relative"
+  >
+    <!-- Left Content Column -->
+    <div
+      class="lg:col-span-7 md:col-span-6 col-span-12 space-y-4 sm:space-y-6 relative z-10"
+    >
+      <h1
+        class="font-bold lg:text-[50px] text-[30px] font-['poppins'] text-[#0A2540] leading-[50px] lg:leading-[80px] text-start sm:text-left"
+      >
+        Building Smarter<br class="hidden lg:block" />
+        E-Commerce and<br class="hidden lg:block" />
+        Real Estate Solutions
+      </h1>
+
+      <p
+        class="text-[#6C777D] font-medium font-['Poppins'] text-sm md:text-base max-w-[570px] text-start leading-[23px] sm:text-left"
+      >
+        We help brands unlock growth with high-performance digital ecosystems,
+        optimized e-commerce experiences, and technology that streamlines
+        operations and drives long-term success.
+      </p>
+
+      <div
+        class="flex flex-row gap-3 pt-2 sm:pt-4 justify-center sm:justify-start"
+      >
+        <a
+          class="inline-flex items-center justify-center w-full sm:w-[166px] h-[43px] font-['Poppins'] text-sm rounded-sm bg-dark text-white font-semibold shadow-md hover:bg-[#0000CC] transition-all hover:scale-[1.02] hover:shadow-lg"
+          href="#contact"
+        >
+          Let's Build
+          <img src="./assets/Group105.png" alt="Arrow" class="w-4 h-3.5 ml-2" />
+        </a>
+        <a
+          class="inline-flex items-center justify-center w-full sm:w-[205px] h-[43px] rounded-sm border border-dark font-['Poppins'] text-sm text-[#0A2540] font-semibold hover:bg-[#0000CC] hover:text-white transition-all hover:scale-[1.02] hover:shadow-lg"
+          href="#portfolio"
+        >
+          View Our Portfolio
+        </a>
+      </div>
+    </div>
+
+    <!-- Right Column with Background Image and Card -->
+    <div class="relative lg:col-span-5 md:col-span-6 col-span-12 mt-6 md:mt-0">
+      <!-- Card Container - FIXED SHADOW ISSUE -->
+      <div
+        class="relative z-10 bg-white/40 backdrop-blur-md border rounded-xl overflow-visible shadow-sm w-full max-w-md mx-auto sm:max-w-none"
+      >
+        <!-- Tabs Container -->
+        <div
+          class="flex flex-wrap sm:flex-wrap justify-center sm:justify-start border-b overflow-x-auto flex-nowrap"
+        >
+          <button
+            class="hero-tab-btn py-3 text-[12px] font-['poppins'] font-medium text-[#686868] hover:bg-[#0000FF] rounded-tl-xl transition-colors flex-1 sm:flex-none min-w-[100px] text-center"
+            data-tabs-group="hero"
+            data-tab-trigger="hero-ai"
+          >
+          AI
+          </button>
+        
+          <button
+            class="hero-tab-btn py-3 text-[12px] font-['poppins'] font-medium text-[#686868] hover:bg-[#0000FF]  transition-colors flex-1 sm:flex-none min-w-[100px] text-center"
+            data-tabs-group="hero"
+            data-tab-trigger="hero-ecommerce"
+          >
+            E-Commerce
+          </button>
+
+          <button
+            class="hero-tab-btn py-3 text-xs font-['poppins'] font-medium text-[#686868] hover:bg-[#0000FF] transition-colors rounded-tr-xl sm:rounded-none flex-1 sm:flex-none min-w-[100px] text-center"
+            data-tabs-group="hero"
+            data-tab-trigger="hero-realestate"
+          >
+            Real Estate
+          </button>
+
+          <button
+            class="sm:block hidden hero-tab-btn py-3 text-xs font-['poppins'] font-medium text-[#686868] hover:bg-[#0000FF] rounded-tr-xl sm:rounded-tr-none transition-colors flex-1 sm:flex-none min-w-[100px] text-center"
+            data-tabs-group="hero"
+            data-tab-trigger="hero-fintech"
+          >
+            Fintech
+          </button>
+         
+        </div>
+
+        <!-- Tab Content -->
+        <div class="p-4 sm:p-6 pb-6">
+          <div
+            class="hero-tab-panel w-full h-[370px] hidden"
+            data-tab-panel="hero-ai"
+          >
+            <img
+              src="./assets/shopping.png"
+              alt="Shopping Image"
+              class="w-full h-full object-contain"
+            />
+          </div>
+          <!-- E-Commerce Tab -->
+          <div
+            class="hero-tab-panel w-full h-[370px] hidden"
+            data-tab-panel="hero-ecommerce"
+          >
+            <img
+              src="./assets/shopping2.png"
+              alt="Shopping Image"
+              class="w-full h-full object-contain"
+            />
+          </div>
+
+          <!-- Real Estate Tab -->
+          <div
+            class="hero-tab-panel w-full h-[370px] hidden"
+            data-tab-panel="hero-realestate"
+          >
+            <img
+              src="./assets/shopping.png"
+              alt="Shopping Image"
+              class="w-full h-full object-contain"
+            />
+          </div>
+
+          <!-- Fintech Tab -->
+          <div
+            class="hero-tab-panel w-full h-[370px] hidden"
+            data-tab-panel="hero-fintech"
+          >
+            <img
+              src="./assets/shopping2.png"
+              alt="Shopping Image"
+              class="w-full h-full object-contain"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

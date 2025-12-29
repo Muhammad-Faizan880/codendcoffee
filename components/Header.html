@@ -1,0 +1,283 @@
+<!-- components/Header.html -->
+<header id="mainHeader" class="header-container bg-transparent relative top-0 z-50 transition-all duration-300 ease-in-out">
+  <div class="container py-0 transition-all duration-300 ease-in-out">
+    <div class="flex justify-between items-center">
+      <!-- ========== LOGO WITH BORDER IMAGES ON BOTH SIDES ========== -->
+
+      <!-- Logo -->
+      <div
+        class="w-[110px] h-[40px] cursor-pointer border-lines "
+      >
+        <img
+          src="./assets/CodeNdCoffee1.png"
+          alt="Logo"
+          class="w-full h-full object-cover"
+        />
+      </div>
+
+      <!-- ========== DESKTOP NAVIGATION (Perfectly Center) ========== -->
+      <nav class="hidden lg:flex items-center justify-center space-x-1">
+        <a
+          href="#home"
+          class="nav-link px-3 md:px-4 py-2 rounded-lg transition-all relative group"
+        >
+          <span
+            class="font-['Poppins'] font-semibold text-[14px] text-[#6C777D] whitespace-nowrap hover:text-dark transition-all"
+          >
+            Home
+          </span>
+          <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-dark group-hover:w-[30px] group-hover:left-1/4 transition-all duration-300"></span>
+        </a>
+
+        <a
+          href="#portfolio"
+          class="nav-link px-3 md:px-4 py-2 rounded-lg  transition-all relative group"
+        >
+          <span
+            class="font-['Poppins'] font-semibold text-[14px]  text-[#6C777D] whitespace-nowrap hover:text-dark transition-all"
+          >
+            Portfolio
+          </span>
+          <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-dark group-hover:w-[30px] group-hover:left-1/4 transition-all duration-300"></span>
+        </a>
+
+        <a
+          href="#about"
+          class="nav-link px-3 md:px-4 py-2 rounded-lg transition-all relative group"
+        >
+          <span
+            class="font-['Poppins'] font-semibold text-[14px]  text-[#6C777D] whitespace-nowrap hover:text-dark transition-all"
+          >
+            About
+          </span>
+          <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-dark group-hover:w-[30px] group-hover:left-1/4 transition-all duration-300"></span>
+        </a>
+
+        <a
+          href="#blogs"
+          class="nav-link px-3 md:px-4 py-2 rounded-lg  transition-all relative group"
+        >
+          <span
+            class="font-['Poppins'] font-semibold text-[14px] text-[#6C777D] whitespace-nowrap hover:text-dark transition-all"
+          >
+            Blogs
+          </span>
+          <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-dark group-hover:w-[30px] group-hover:left-1/4 transition-all duration-300"></span>
+        </a>
+
+        <a
+          href="#case-studies"
+          class="nav-link px-3 md:px-4 py-2 rounded-lg  transition-all relative group"
+        >
+          <span
+            class="font-['Poppins'] font-semibold text-[14px] text-[#6C777D] whitespace-nowrap hover:text-dark transition-all"
+          >
+            Case Studies
+          </span>
+          <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-dark group-hover:w-[30px] group-hover:left-1/4 transition-all duration-300"></span>
+        </a>
+
+        <a
+          href="#contact"
+          class="nav-link px-3 md:px-4 py-2 rounded-lg transition-all relative group"
+        >
+          <span
+            class="font-['Poppins'] font-semibold text-[14px] text-[#6C777D] whitespace-nowrap hover:text-dark transition-all"
+          >
+            Contact
+          </span>
+          <span class="absolute bottom-0 left-1/2 w-0 h-0.5 bg-dark group-hover:w-[30px] group-hover:left-1/4 transition-all duration-300"></span>
+        </a>
+      </nav>
+
+      <!-- CTA BUTTON with Image Icon -->
+      <div class="hidden lg:flex items-center z-10">
+        <a
+          href="#contact"
+          class="bg-dark hover:bg-[#0000FF] text-white px-4 md:px-5 lg:px-6 py-2 w-[180px] md:w-[200px] lg:w-[220px] rounded-sm font-semibold font-['poppins'] text-[13px] md:text-[14px] lg:text-[15px] transition-all transform hover:scale-105 shadow-md hover:shadow-lg flex justify-center items-center space-x-2"
+        >
+          <span class="whitespace-nowrap">Start your Project</span>
+          <img
+            src="./assets/Vector4.png"
+            alt="Logo"
+            class="w-2 h-2 object-contain"
+          />
+        </a>
+      </div>
+
+      <!-- ========== MOBILE MENU BUTTON ========== -->
+      <button
+        id="mobileMenuBtn"
+        class="lg:hidden flex flex-col space-y-1.5 p-2 z-10"
+      >
+        <span
+          class="w-6 h-0.5 bg-gray-700 rounded transition-all duration-300"
+        ></span>
+        <span
+          class="w-6 h-0.5 bg-gray-700 rounded transition-all duration-300"
+        ></span>
+        <span
+          class="w-6 h-0.5 bg-gray-700 rounded transition-all duration-300"
+        ></span>
+      </button>
+    </div>
+
+    <!-- ========== MOBILE MENU DRAWER ========== -->
+    <div
+      id="mobileMenu"
+      class="lg:hidden fixed inset-x-0 top-16 bg-white shadow-xl transform transition-all duration-300 ease-in-out overflow-hidden max-h-0"
+    >
+      <div class="container mx-auto px-4 pb-4">
+        <!-- Mobile Navigation -->
+        <div class="flex flex-col space-y-1 py-4">
+          <a
+            href="#home"
+            class="mobile-nav-link flex items-center space-x-3 px-4 py-3 rounded-lg hover:bg-blue-50 transition-all relative group"
+          >
+            <svg
+              class="w-5 h-5 text-blue-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+              />
+            </svg>
+            <span class="font-['Poppins'] font-medium text-[16px] hover:text-dark transition-all">Home</span>
+            <span class="absolute bottom-1 left-4 w-0 h-0.5 bg-dark group-hover:w-[calc(100%-2rem)] transition-all duration-300"></span>
+          </a>
+
+          <a
+            href="#portfolio"
+            class="mobile-nav-link flex items-center space-x-3 px-4 py-3 rounded-lg hover:bg-blue-50 transition-all relative group"
+          >
+            <svg
+              class="w-5 h-5 text-blue-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"
+              />
+            </svg>
+            <span class="font-['Poppins'] font-medium text-[16px] hover:text-dark transition-all"
+              >Portfolio</span
+            >
+            <span class="absolute bottom-1 left-4 w-0 h-0.5 bg-dark group-hover:w-[calc(100%-2rem)] transition-all duration-300"></span>
+          </a>
+
+          <a
+            href="#about"
+            class="mobile-nav-link flex items-center space-x-3 px-4 py-3 rounded-lg hover:bg-blue-50 transition-all relative group"
+          >
+            <svg
+              class="w-5 h-5 text-blue-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+              />
+            </svg>
+            <span class="font-['Poppins'] font-medium text-[16px] hover:text-dark transition-all">About</span>
+            <span class="absolute bottom-1 left-4 w-0 h-0.5 bg-dark group-hover:w-[calc(100%-2rem)] transition-all duration-300"></span>
+          </a>
+
+          <a
+            href="#blogs"
+            class="mobile-nav-link flex items-center space-x-3 px-4 py-3 rounded-lg hover:bg-blue-50 transition-all relative group"
+          >
+            <svg
+              class="w-5 h-5 text-blue-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 20l9-7-9-7-9 7 9 7z"
+              />
+            </svg>
+            <span class="font-['Poppins'] font-medium text-[16px] hover:text-dark transition-all">Blogs</span>
+            <span class="absolute bottom-1 left-4 w-0 h-0.5 bg-dark group-hover:w-[calc(100%-2rem)] transition-all duration-300"></span>
+          </a>
+
+          <a
+            href="#case-studies"
+            class="mobile-nav-link flex items-center space-x-3 px-4 py-3 rounded-lg hover:bg-blue-50 transition-all relative group"
+          >
+            <svg
+              class="w-5 h-5 text-blue-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M7 8h10M7 12h6m-6 4h10"
+              />
+            </svg>
+            <span class="font-['Poppins'] font-medium text-[16px] hover:text-dark transition-all"
+              >Case Studies</span
+            >
+            <span class="absolute bottom-1 left-4 w-0 h-0.5 bg-dark group-hover:w-[calc(100%-2rem)] transition-all duration-300"></span>
+          </a>
+
+          <a
+            href="#contact"
+            class="mobile-nav-link flex items-center space-x-3 px-4 py-3 rounded-lg hover:bg-blue-50 transition-all relative group"
+          >
+            <svg
+              class="w-5 h-5 text-blue-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+              />
+            </svg>
+            <span class="font-['Poppins'] font-medium text-[16px] hover:text-dark transition-all"
+              >Contact</span
+            >
+            <span class="absolute bottom-1 left-4 w-0 h-0.5 bg-dark group-hover:w-[calc(100%-2rem)] transition-all duration-300"></span>
+          </a>
+        </div>
+
+        <!-- Mobile CTA Button -->
+        <div class="mt-4 pt-4 border-t border-gray-100">
+          <a
+            href="#contact"
+            class="bg-dark hover:bg-[#0000FF] text-white px-6 py-3 w-full rounded-sm font-semibold font-['poppins'] text-[15px] transition-all transform hover:scale-105 shadow-md hover:shadow-lg flex justify-center items-center space-x-2"
+          >
+            <span class="whitespace-nowrap">Start your Project</span>
+            <img
+              src="./assets/Vector4.png"
+              alt="Logo"
+              class="w-2 h-2 object-contain ml-2"
+            />
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
